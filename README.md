@@ -1,2 +1,2 @@
-# Bassibazzi.github.io
+# bassibazzi.github.io
 Photography portfolio
